@@ -24,7 +24,7 @@
     <PackageReference Include="Microsoft.Azure.Functions.Worker.Extensions.Timer" Version="4.3.1" />
     <PackageReference Include="Microsoft.Azure.Functions.Worker.Sdk" Version="2.0.2" />
     <PackageReference Include="Microsoft.Graph" Version="5.77.0" />
-    <PackageReference Include="Microsoft.Identity.Web" Version="3.8.4" />
+    <PackageReference Include="Microsoft.Identity.Web" Version="3.16.0" />
     <PackageReference Include="Microsoft.Identity.Web.MicrosoftGraph" Version="3.8.4" />
     <PackageReference Include="OneOf" Version="3.0.271" />
     <PackageReference Include="Riok.Mapperly" Version="4.2.1" />
